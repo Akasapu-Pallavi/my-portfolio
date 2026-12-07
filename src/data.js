@@ -20,16 +20,17 @@ export const achievements = [
   ['🎓','NPTEL · IIT KHARAGPUR · 2026','Data Structures and Algorithms using Java','Score: 72%'],
   ['💻','SMARTBRIDGE & APSCHE · 2026','Full Stack Development (MERN) Virtual Internship','120 hours'],
   ['🐍','CISCO NETWORKING ACADEMY · 2025','Python Essentials 1',''],
-  ['🤖','EDUMOON','Large Language Models (LLMs)','']]
+  ['🤖','EDUMOON','Large Language Models (LLMs)',''],
+  ['🛡️','TATA','Cybersecurity Analyst Job Simulation','']]
 export const experience = [
-  ['NOV 2024 – MAY 2025 · 6 MONTHS','Trainee','Edygrad One Pvt Ltd.','Short-term internship course during my diploma, with structured technical training.'],
+  ['NOV 2024 – APR 2025 · 6 MONTHS','Trainee','Edygrad One Pvt Ltd.','Short-term internship course during my diploma, with structured technical training.'],
   ['MAY 2025 · 45 DAYS · REMOTE','Internship','Edumoon','Technical training on Large Language Models and the basics of Generative AI.'],
-  ['2026 · 120 HOURS','Virtual Internship','SmartBridge & APSCHE','Full Stack Development (MERN).']]
+  ['2026 · 120 HOURS','Virtual Internship','SmartBridge & APSCHE','Full Stack Development (MERN).'],
+  ['VIRTUAL','Internship','APSCHE','Data Structures and Algorithms using Java.']]
 export const journey = [
   ['2025 – 2028','B.Tech CSE (AI & ML), ANITS','Visakhapatnam · CGPA 8.15/10'],
   ['2022 – 2025','Diploma in Computer Engineering','Government Polytechnic for Women, Bheemunipatnam · 87.3%']]
 export const contacts = [
   ['GitHub','Akasapu-Pallavi','https://github.com/Akasapu-Pallavi'],
   ['LinkedIn','pallavi-akasapu','https://www.linkedin.com/in/pallavi-akasapu-903471340/'],
-  ['Email','akasapupallavi@gmail.com','mailto:akasapupallavi@gmail.com'],
-  ['Earlier portfolio','my-portfolio-pallavi67.vercel.app','https://my-portfolio-pallavi67.vercel.app']]
+  ['Email','akasapupallavi@gmail.com','mailto:akasapupallavi@gmail.com'],]
